@@ -33,7 +33,7 @@ const OPPORTUNITIES = [
   },
   {
     id: 2,
-    jobCandiiId: "6aedc6f1994d5865fc31a2e0",
+    jobCandiiId: "6afd92fa6e55ac53dbe39953",
     title: "Full Stack Development Intern",
     domain: "Software Development",
     type: "Internship",

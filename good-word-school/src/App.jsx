@@ -78,7 +78,7 @@ const OPPORTUNITIES = [
 ];
 
 const JOB_CANDII_URL =
-  "https://job-candii.vercel.app/dashboard/seeker?module=browse";
+  "https://jobcandii.com/dashboard/seeker?module=browse";
 
 const JOBCANDII_BASE_URL =
   import.meta.env?.VITE_JOBCANDII_API_URL ||
@@ -312,7 +312,7 @@ export default function App() {
 
   // Verified JobCandii direct job URL (inside Seeker Dashboard Browse Jobs view)
   const jobCandiiApplyUrl = activeModalJob?.jobCandiiId
-    ? `https://job-candii.vercel.app/dashboard/seeker?module=browse&jobId=${activeModalJob.jobCandiiId}`
+    ? `https://jobcandii.com/dashboard/seeker?module=browse&jobId=${activeModalJob.jobCandiiId}`
     : JOB_CANDII_URL;
 
   // Light, subtle 3D Tilt Hover Animation

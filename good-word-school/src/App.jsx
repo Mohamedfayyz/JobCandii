@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import "./App.css";
-import goodwordLogo from "./assets/goodword-logo.png";
+import goodwordLogo from "./assets/goodword2-logo.png";
 import partnerLogo from "./assets/partner-logo.png";
 
 // ============================================================================
@@ -391,7 +391,7 @@ export default function App() {
             Drop Resume &amp; Launch Your Career
           </h1>
           <p className="hero-subtitle">
-            Explore curated internship pathways at Goodwork Entrepreneurship Center designed to build practical skills, deliver real-world projects, and accelerate professional growth.
+            Explore curated internship pathways at Goodwork Technologies designed to build practical skills, deliver real-world projects, and accelerate professional growth.
           </p>
         </div>
       </header>
@@ -402,7 +402,7 @@ export default function App() {
           <div className="intro-card-header">
             <div className="intro-pill">
               <span className="intro-pill-sparkle">✦</span>
-              <span>Goodwork Entrepreneurship Center</span>
+              <span>Goodword Technologies  </span>
             </div>
             <span className="intro-tag">Practical Learning &amp; Internships</span>
           </div>
@@ -412,7 +412,7 @@ export default function App() {
           </h2>
 
           <p className="intro-card-text">
-            The Goodwork Entrepreneurship Center provides immersive internship and learning opportunities for students and emerging talent to gain practical experience, develop professional skills, and work on real-world projects alongside experienced industry mentors.
+            The Goodwork Technologies provides immersive internship and learning opportunities for students and emerging talent to gain practical experience, develop professional skills, and work on real-world projects alongside experienced industry mentors.
           </p>
 
           <div className="intro-highlights-row">
@@ -601,7 +601,7 @@ export default function App() {
       <footer className="announcement-footer">
         <div className="footer-content">
           <p className="footer-title">
-            Goodwork Entrepreneurship Center
+            Goodwork Technologies
           </p>
           <p className="footer-tagline">
             Empowering students and aspiring professionals with practical industry experience.
@@ -610,7 +610,7 @@ export default function App() {
             Applications are submitted and processed through JobCandii.
           </span>
           <p className="footer-copyright">
-            © {new Date().getFullYear()} Goodwork Entrepreneurship Center. All rights reserved.
+            © {new Date().getFullYear()} Goodwork Technologies. All rights reserved.
           </p>
         </div>
       </footer>
@@ -660,7 +660,7 @@ export default function App() {
                   </svg>
                   {(jobDetails?.companyId && companyMap[jobDetails.companyId]) ||
                     jobDetails?.company ||
-                    "GoodWord Entrepreneurship Center"}
+                    "GoodWord Technologies"}
                 </span>
                 <span className="modal-meta-item">
                   <svg className="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
